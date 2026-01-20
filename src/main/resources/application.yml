@@ -1,0 +1,15 @@
+quarkus:
+  application:
+    name: sample
+
+  # ===== JACKSON =====
+  jackson:
+    fail-on-unknown-properties: false
+    write-dates-as-timestamps: false
+    serialization-inclusion: non-null
+
+  log:
+    level: INFO
+
+greeting:
+  message: "hello"
